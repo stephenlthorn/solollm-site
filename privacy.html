@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SoloLLM</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0d0d0d;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+    header {
+      padding: 48px 24px 32px;
+      text-align: center;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; color: #00e5cc; }
+    header p { color: #888; margin-top: 8px; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 16px;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    nav a { color: #00e5cc; text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { text-decoration: underline; }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #00e5cc;
+      margin: 32px 0 10px;
+    }
+    h2:first-child { margin-top: 0; }
+    p { color: #ccc; margin-bottom: 16px; }
+    ul { color: #ccc; padding-left: 20px; margin-bottom: 16px; }
+    ul li { margin-bottom: 6px; }
+    .summary {
+      background: #00e5cc12;
+      border: 1px solid #00e5cc33;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      color: #00e5cc;
+      font-weight: 500;
+    }
+    .updated { color: #555; font-size: 0.85rem; margin-bottom: 32px; }
+    footer {
+      text-align: center;
+      padding: 32px;
+      color: #444;
+      font-size: 0.85rem;
+      border-top: 1px solid #1f1f1f;
+    }
+    a { color: #00e5cc; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SoloLLM</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/privacy.html">Privacy Policy</a>
+  <a href="mailto:support@solollm.app">Support</a>
+</nav>
+
+<main>
+
+  <p class="updated">Last updated: April 2025</p>
+
+  <div class="summary">
+    The short version: SoloLLM collects zero data. Everything runs on your device.
+  </div>
+
+  <h2>Overview</h2>
+  <p>
+    SoloLLM is designed from the ground up to keep your data on your device.
+    All AI inference is performed locally using on-device hardware. We do not
+    operate servers that process your conversations, and we have no ability to
+    access anything you type or any response the model generates.
+  </p>
+
+  <h2>Data We Do Not Collect</h2>
+  <ul>
+    <li>Your conversations and chat history</li>
+    <li>Your name, email address, or any account information</li>
+    <li>Device identifiers or advertising IDs</li>
+    <li>Location data</li>
+    <li>Health, calendar, contacts, or other personal data accessed by tools</li>
+    <li>Usage analytics or crash reports</li>
+    <li>Any other personal information</li>
+  </ul>
+
+  <h2>Network Activity</h2>
+  <p>SoloLLM makes network requests only in two cases:</p>
+  <ul>
+    <li>
+      <strong>Model downloads</strong> — when you download a GGUF model file,
+      the request goes directly to the source URL (e.g., Hugging Face). We do
+      not proxy or log these requests.
+    </li>
+    <li>
+      <strong>Web Search tool</strong> — if you enable the Web Search tool and
+      ask the AI to search, a query is sent to DuckDuckGo. DuckDuckGo's own
+      privacy policy applies to that request. Your query is not sent to us.
+    </li>
+  </ul>
+  <p>
+    All other AI processing — including your messages, the model's responses,
+    and any tool results from Calendar, Reminders, Notes, or Clipboard —
+    happens entirely on your device and is never transmitted anywhere.
+  </p>
+
+  <h2>iOS Permissions</h2>
+  <p>
+    SoloLLM requests device permissions only for features you choose to enable.
+    Data accessed through these permissions (calendar events, reminders, etc.)
+    is used only to answer your question locally. It is never stored by the app
+    beyond the current conversation, and never leaves your device.
+  </p>
+
+  <h2>Third-Party SDKs</h2>
+  <p>
+    SoloLLM uses <a href="https://github.com/ggerganov/llama.cpp" target="_blank">llama.cpp</a>
+    (MIT license) for on-device inference. It contains no analytics SDKs,
+    advertising SDKs, or any other third-party libraries that collect data.
+  </p>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    SoloLLM does not knowingly collect information from anyone, including
+    children under 13. Because no data is collected at all, there is nothing
+    to delete or request.
+  </p>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this URL
+    with a new "last updated" date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions? Email <a href="mailto:support@solollm.app">support@solollm.app</a>
+  </p>
+
+</main>
+
+<footer>
+  &copy; 2025 SoloLLM &middot; <a href="/privacy.html">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
